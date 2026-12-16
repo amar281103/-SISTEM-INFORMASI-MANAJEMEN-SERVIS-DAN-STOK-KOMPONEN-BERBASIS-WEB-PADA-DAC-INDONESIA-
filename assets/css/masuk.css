@@ -1,0 +1,205 @@
+* {
+            margin: 0;
+            padding: 0;
+            font-family: Segoe UI, sans-serif;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f0f4f8;
+            padding: 20px;
+        }
+
+        .kembali {
+            display: inline-block;
+            margin-bottom: 15px;
+            color: #2980b9;
+            text-decoration: none;
+        }
+
+        .kotak {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            max-width: 700px;
+            margin: 0 auto;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        select {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 20px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .input-nomor-unit {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0 4px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .bantuan-nomor-unit {
+            margin: 0 0 14px;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        .link-tipe {
+            display: inline-block;
+            color: #e67e22;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .toolbar-unit {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px 14px;
+            margin-bottom: 16px;
+        }
+
+        .toolbar-unit-kanan {
+            display: flex;
+            align-items: stretch;
+            justify-content: flex-end;
+            flex-wrap: nowrap;
+            gap: 8px;
+            margin-left: auto;
+        }
+
+        .toolbar-unit .btn-impor,
+        .btn-export {
+            display: inline-flex;
+            width: auto;
+            min-height: 40px;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 9px 14px;
+            border: 0;
+            border-radius: 6px;
+            font-size: 14px;
+            line-height: 1;
+            white-space: nowrap;
+        }
+
+        .toolbar-unit .btn-impor {
+            background: #217346;
+        }
+
+        .toolbar-unit .btn-impor:hover {
+            background: #185c37;
+        }
+
+        .btn-export {
+            background: #217346;
+            color: white;
+            text-decoration: none;
+        }
+
+        .btn-export:hover {
+            background: #185c37;
+        }
+
+        @media (max-width: 600px) {
+            .toolbar-unit {
+                align-items: flex-start;
+            }
+
+            .toolbar-unit-kanan {
+                width: 100%;
+                justify-content: stretch;
+                margin-left: 0;
+            }
+
+            .toolbar-unit-kanan .btn-export,
+            .toolbar-unit-kanan .btn-impor {
+                flex: 1;
+            }
+
+        }
+
+        button {
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        button:hover {
+            background: #219a52;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+            font-size: 14px;
+        }
+
+        th,
+        td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background: #f8f9fa;
+            color: #2c3e50;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            background: #f39c12;
+            color: white;
+        }
+
+        .kosong {
+            color: #888;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .aksi-tabel {
+            flex-wrap: nowrap;
+        }
+
+        .required-marker {
+            color: red;
+        }
+
+        .warning-tip {
+            margin: -10px 0 15px;
+            color: #e74c3c;
+        }
+
+        .unit-list-heading {
+            margin-top: 40px;
+        }
+
+        button:disabled {
+            opacity: .5;
+            cursor: not-allowed;
+        }

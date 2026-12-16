@@ -1,0 +1,302 @@
+* {
+            margin: 0;
+            padding: 0;
+            font-family: Segoe UI, sans-serif;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f0f4f8;
+            padding: 20px;
+        }
+
+        .kotak {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        select,
+        input {
+            width: 100%;
+            padding: 11px;
+            margin: 5px 0;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .nomor-tampil {
+            background: #e8f4fd;
+            padding: 12px;
+            border-radius: 6px;
+            margin: 8px 0;
+            font-weight: bold;
+            font-size: 18px;
+            text-align: center;
+        }
+
+        .form-tambah {
+            border: 1px dashed #3498db;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            background: #f0f8ff;
+        }
+
+        .pencarian-belum-dipecah {
+            margin-top: 20px;
+            padding: 18px;
+            border: 1px solid #d6e4f0;
+            border-radius: 8px;
+            background: #f8fbff;
+        }
+
+        .hasil-belum-dipecah {
+            margin-top: 15px;
+            padding: 12px;
+            border-radius: 6px;
+            background: #eef7ee;
+        }
+
+        .hasil-belum-dipecah table {
+            margin-top: 10px;
+            background: white;
+        }
+
+        button {
+            padding: 10px 18px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .btn-tambah {
+            background: #3498db;
+            color: white;
+            margin-top: 8px;
+        }
+
+        .btn-simpan {
+            background: #27ae60;
+            color: white;
+            width: 100%;
+            padding: 13px;
+            margin-top: 20px;
+            font-size: 16px;
+        }
+
+        .tersembunyi {
+            display: none;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            font-size: 13px;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background: #f8f9fa;
+        }
+
+        .wajib {
+            color: #e74c3c;
+        }
+
+        .opsional {
+            color: #888;
+            font-size: 13px;
+        }
+
+        .daftar-saat-ini {
+            margin-top: 10px;
+            padding: 10px;
+            background: #e9ecef;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .judul-tabel {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-top: 35px;
+        }
+
+        .btn-export {
+            display: inline-block;
+            padding: 9px 14px;
+            background: #217346;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .btn-export:hover {
+            background: #185c37;
+        }
+
+        .pesan-pemecahan {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 6px;
+        }
+
+        .pesan-pemecahan-peringatan {
+            background: #fff3cd;
+        }
+
+        .pesan-pemecahan-sukses {
+            background: #d1e7dd;
+        }
+
+        .pesan-pemecahan-gagal {
+            padding: 12px;
+            margin: 15px 0;
+            background: #f8d7da;
+            font-weight: 500;
+        }
+
+        .pesan-pemecahan-notifikasi {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .teks-kosong,
+        .nilai-kosong {
+            color: #888;
+        }
+
+        .peringatan-komponen {
+            margin-top: 5px;
+            color: #e74c3c;
+        }
+
+        .tabel-kosong {
+            padding: 20px;
+            color: #888;
+            text-align: center;
+        }
+
+        .btn-simpan:disabled {
+            opacity: .5;
+            cursor: not-allowed;
+        }
+
+        @media (max-width: 600px) {
+            body,
+            body.sidebar-tertutup,
+            html.sidebar-tertutup body {
+                min-width: 0;
+                padding: 76px 10px 10px 10px !important;
+            }
+
+            .kotak {
+                width: 100% !important;
+                max-width: none !important;
+                margin: 0 !important;
+                padding: 16px 12px;
+                border-radius: 8px;
+            }
+
+            h2 {
+                margin-bottom: 16px;
+                font-size: 20px;
+                line-height: 1.25;
+            }
+
+            label {
+                margin-top: 12px;
+                font-size: 14px;
+            }
+
+            select,
+            input {
+                min-width: 0;
+                font-size: 14px;
+            }
+
+            .nomor-tampil {
+                font-size: 16px;
+            }
+
+            .form-tambah {
+                margin: 14px 0;
+                padding: 12px;
+            }
+
+            .daftar-saat-ini {
+                max-height: 150px;
+                overflow-y: auto;
+                font-size: 13px;
+                line-height: 1.5;
+            }
+
+            .judul-tabel {
+                align-items: flex-start;
+                flex-direction: column;
+                margin-top: 24px;
+            }
+
+            .judul-tabel > div {
+                display: flex;
+                width: 100%;
+                gap: 8px;
+            }
+
+            .judul-tabel .btn-export,
+            .judul-tabel .btn-impor {
+                display: inline-flex;
+                flex: 1;
+                min-height: 40px;
+                align-items: center;
+                justify-content: center;
+                margin: 0;
+                width: auto;
+                text-align: center;
+            }
+
+            .pencarian-belum-dipecah {
+                padding: 12px;
+            }
+
+            .hasil-belum-dipecah {
+                padding: 10px;
+            }
+
+            table {
+                font-size: 12px;
+            }
+
+            th,
+            td {
+                padding: 8px;
+            }
+        }

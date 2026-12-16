@@ -1,0 +1,20 @@
+LATAR BELAKANG
+
+Pengelolaan servis dan komponen membutuhkan pencatatan unit masuk, komponen yang dilepas, serta komponen yang dikembalikan. Jika pencatatan dilakukan secara terpisah atau manual, data lebih sulit dicari, diringkas, dan dicadangkan. Karena itu, dibuat aplikasi manajemen servis dan stok untuk membantu mitra mengelola informasi tersebut secara terpusat.
+
+TEKNOLOGI DAN TOOLS
+
+- PHP untuk logika aplikasi dan pengolahan data.
+- MySQL sebagai penyimpanan utama, dengan JSON sebagai mode cadangan saat MySQL tidak tersedia.
+- HTML, CSS, dan JavaScript untuk halaman dan interaksi aplikasi.
+- XAMPP untuk menjalankan aplikasi dan database secara lokal.
+- PDO untuk koneksi dan pengolahan database.
+- CSV/Excel untuk impor dan ekspor data.
+
+FITUR UTAMA
+
+Aplikasi menyediakan login dengan role admin dan karyawan, pengelolaan tipe barang dan unit masuk, pencatatan pemecahan komponen beserta kondisi dan tujuannya, pencatatan pengembalian, serta pencarian komponen berdasarkan tipe atau nomor unit. Dashboard menampilkan ringkasan data. Data juga dapat diimpor, diekspor, dan dicadangkan. Tersedia pula asisten SERA untuk membantu menjawab pertanyaan seputar data aplikasi.
+
+MANFAAT LUARAN BAGI INSTANSI/SEKOLAH MITRA
+
+Luaran ini membantu mitra mencatat dan mencari data servis dengan lebih teratur, mempercepat pemantauan unit dan komponen, serta memudahkan pembuatan ringkasan dan laporan. Fitur cadangan data membantu mengurangi risiko kehilangan data, sementara pengaturan hak akses mendukung pengelolaan akun sesuai peran. Aplikasi dapat menjadi sarana digitalisasi proses administrasi servis di lingkungan mitra.

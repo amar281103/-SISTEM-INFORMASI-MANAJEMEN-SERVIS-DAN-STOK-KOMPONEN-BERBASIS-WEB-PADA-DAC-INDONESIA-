@@ -1,0 +1,167 @@
+* {
+            margin: 0;
+            padding: 0;
+            font-family: Segoe UI, sans-serif;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f0f4f8;
+            padding: 20px;
+        }
+
+        .wadah {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        a {
+            color: #2980b9;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .kotak {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+
+        select,
+        input,
+        textarea {
+            width: 100%;
+            padding: 11px;
+            margin: 5px 0;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .btn-simpan {
+            background: #e67e22;
+            color: white;
+            width: 100%;
+            margin-top: 20px;
+            font-size: 16px;
+        }
+
+        .btn-simpan:hover {
+            background: #cf6f18;
+        }
+
+        .wajib {
+            color: #e74c3c;
+        }
+
+        .opsional {
+            color: #888;
+            font-size: 13px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background: #f8f9fa;
+        }
+
+        .sudah-kembali {
+            color: #27ae60;
+            font-weight: bold;
+        }
+
+        .belum-kembali {
+            color: #e67e22;
+        }
+
+        .kosong {
+            text-align: center;
+            color: #888;
+            padding: 20px;
+        }
+
+        .tersembunyi {
+            display: none;
+        }
+
+        .nomor-tampil {
+            background: #e8f4fd;
+            padding: 12px;
+            border-radius: 6px;
+            margin: 8px 0;
+            font-weight: bold;
+            font-size: 18px;
+            text-align: center;
+        }
+
+        .btn-export {
+            background: #217346;
+            color: white;
+            padding: 9px 14px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .btn-export:hover {
+            background: #185c37;
+        }
+
+        .aksi-tabel {
+            flex-wrap: nowrap;
+        }
+
+        .pesan-pengembalian {
+            padding: 12px;
+            margin: 15px 0;
+            border-radius: 6px;
+        }
+
+        .pesan-pengembalian-gagal {
+            background: #f8d7da;
+        }
+
+        .pesan-pengembalian-sukses {
+            margin-bottom: 20px;
+            background: #d1e7dd;
+            text-align: center;
+        }
+
+        .nilai-kosong {
+            color: #aaa;
+        }

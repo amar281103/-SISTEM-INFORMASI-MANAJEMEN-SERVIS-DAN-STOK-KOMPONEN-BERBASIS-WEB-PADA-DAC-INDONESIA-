@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    place-items: center;
+    background: #f0f4f8;
+    color: #2c3e50;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.kartu-login {
+    width: min(100%, 430px);
+    padding: 30px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, .12);
+}
+
+.kartu-login h1 {
+    margin: 0 0 10px;
+    text-align: center;
+}
+
+.kartu-login p {
+    margin: 0 0 22px;
+    color: #64748b;
+    line-height: 1.5;
+}
+
+.kartu-login label {
+    display: block;
+    margin: 14px 0 6px;
+    font-weight: 600;
+}
+
+.kartu-login input {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.kartu-login button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: 0;
+    border-radius: 6px;
+    background: #27ae60;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pesan-error {
+    padding: 11px 12px;
+    border-radius: 6px;
+    background: #fee2e2;
+    color: #991b1b;
+    line-height: 1.45;
+}

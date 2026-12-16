@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+}
+
+.wadah-user {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.wadah-user > h1,
+.wadah-user > p {
+    margin-bottom: 12px;
+    color: #2c3e50;
+}
+
+.kartu-user {
+    margin-top: 20px;
+    padding: 22px;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .1);
+}
+
+.kartu-user h2 {
+    margin: 0 0 16px;
+}
+
+.form-user {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    align-items: end;
+    gap: 14px;
+}
+
+.form-user label {
+    display: grid;
+    gap: 6px;
+    font-weight: 600;
+}
+
+.form-user input,
+.form-user select,
+.tabel-user input,
+.tabel-user select {
+    min-width: 125px;
+    padding: 9px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.form-user button,
+.aksi-user button {
+    width: auto;
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 5px;
+    background: #27ae60;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+.tabel-user {
+    overflow-x: auto;
+}
+
+.tabel-user table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabel-user th,
+.tabel-user td {
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.tabel-user small {
+    display: block;
+    margin-top: 4px;
+    color: #64748b;
+}
+
+.aksi-user {
+    display: flex;
+    gap: 7px;
+}
+
+.aksi-user form {
+    margin: 0;
+}
+
+.aksi-user .tombol-hapus {
+    background: #e74c3c;
+}
+
+.pesan-user {
+    margin: 14px 0;
+    padding: 12px;
+    border-radius: 6px;
+    background: #fff3cd;
+    color: #664d03;
+}
+
+@media (max-width: 600px) {
+    .kartu-user {
+        padding: 15px;
+    }
+
+    .tabel-user table {
+        min-width: 760px;
+    }
+}
